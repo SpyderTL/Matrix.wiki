@@ -1,5 +1,3 @@
-# Computer
-
 A computer is a device that, when powered on, will run programs and host services.  It can also connect to a network using a Network Adapter, store files using a Storage Device, and display a user interface using a Video Adapter.
 
 ## Startup
