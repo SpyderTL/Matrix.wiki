@@ -1,5 +1,3 @@
-# Network
-
 A network connects multiple Network Adapters together, allowing them to send Network Packets to one or more attached Network Adapters.
 
 ### Network Packets
