@@ -1,0 +1,1 @@
+A Console is a simple input/output user interface that allows text to be entered and displayed on a screen.  Each block of text sent to the console usually results in a block of text returned by the console.
